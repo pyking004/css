@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Flex4:CSS</title>
+        <style>
+            .flexContainer{
+                display: flex;
+                border: 2px solid red;
+            }
+            .flexContainer > div{
+                border: 2px solid blue;
+                margin: 5px;
+                padding: 5px;
+                font-size: 25px;
+                width: 100px;
+                text-align: center;
+                color: red;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="flexContainer">
+            <div style="flex-grow: 1;">Flex1</div>
+            <div style="flex-grow: 1;">Flex2</div>
+            <div style="flex-grow: 3;">Flex3</div>
+            <div style="flex-grow: 1;">Flex4</div>
+            <div style="flex-grow: 1;">Flex5</div>
+        </div>
+    </body>
+</html>

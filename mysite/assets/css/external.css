@@ -1,0 +1,22 @@
+header{
+    color: red;
+    background-color: aqua;
+    text-align: center;
+    position: fixed;
+    width: 100%;
+    top: 0;
+    right: 0.5%;
+}
+main{
+    color: blue;
+    text-align: center;
+}
+footer{
+    background-color: rgb(2, 2, 36);
+    color: aliceblue;
+    text-align: center;
+    position: fixed;
+    width: 100%;
+    bottom: 0.5%;
+    right: 0.5%;
+}

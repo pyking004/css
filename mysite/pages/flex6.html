@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Flex4:CSS</title>
+        <style>
+            .flexContainer{
+                display: flex;
+                border: 2px solid red;
+                height: 70px;
+                
+            }
+            .flexContainer > div{
+                /* border: 2px solid blue; */
+                margin: 3px;
+                padding: 2px;
+                font-size: 20px;
+                width: 60px;
+                text-align: center;
+                /* color: red; */
+            }
+            a{
+                text-decoration: none;
+            }
+            input[type=search]{
+                height: 30px;
+                border-radius: 10px;
+                border-color: rgb(88, 187, 234);
+                background-color: aliceblue;
+                padding-left: 15px;
+                margin-left: 10px;
+                font-size: 20px;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="flexContainer">
+            <div style="line-height: 70px;">
+                <img src="/assets/images/userLogin2.jpg" alt="" width="60px">
+            </div>
+            <div style="flex-grow: 1;"></div>
+            <div style="flex-grow: 1;">
+                <input type="search" name="" id="" size="40" placeholder="search">
+            </div>
+            <div style="align-self: first baseline;">
+                <a href="">About</a>
+            </div>
+            <div style="align-self: first baseline;">
+                <a href="">Login</a>
+            </div>
+            <div style="align-self: first baseline;">
+                <a href="">SignUp</a>
+            </div>
+        </div>
+    </body>
+</html>

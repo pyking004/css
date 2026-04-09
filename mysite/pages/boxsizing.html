@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>BoxSizing</title>
+        <style>
+            .parent{
+                border: 10px solid red;
+                height: 120px;
+                width: 190px;
+            }
+            .child{
+                border: 10px solid blue;
+                height: inherit;
+                width: inherit;
+                box-sizing: border-box;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="parent">
+            <div class="child"></div>
+        </div>
+    </body>
+</html>

@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Form:CSS</title>
+        <style>
+            .formContainer{
+                width: 50%;
+                margin-left: auto;
+                margin-right: auto;
+            }
+            h3{
+                text-align: center;
+                background-color: rgb(255, 68, 0);
+                font-size: 25px;
+                color: aliceblue;
+            }
+            form{
+                border: 3px solid aliceblue;
+            }
+            input[type=text], input[type=password]{
+                width: 100%;
+                padding: 10px 16px;
+                margin: 6px 0;
+                display: inline-block;
+                border: 1px solid blue;
+                border-radius: 8px;
+                box-sizing: border-box;
+                color: rgb(1, 1, 16);
+                font-size: 18px;
+            }
+            button{
+                background-color: green;
+                color: aliceblue;
+                padding: 10px 18px;
+                margin: 6px 0;
+                border: none;
+                cursor: pointer;
+                width: 100%;
+                font-size: 15px;
+                font-weight: bold;
+            }
+            button:hover{
+                opacity: 0.7;
+            }
+            .cancelbtn{
+                width: auto;
+                padding: 10px 16px;
+                background-color: red;
+            }
+            .imgContainer{
+                text-align: center;
+                margin: 10px 0 10px 0;
+            }
+            .avatar{
+                width: 30%;
+            }
+            .container{
+                padding: 5px 10px;
+                margin: 0;
+            }
+            span.fpwd{
+                float: right;
+                padding: 14px;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="formContainer">
+            <h3>Student Login</h3>
+            <form>
+                <div class="imgContainer">
+                    <img src="/assets/images/userLogin2.jpg" alt="Login Avatar" class="avatar" width="250" height="250">
+                </div>
+                <div class="container">
+                    <!-- <label for="">Student Name :</label> -->
+                    <input type="text" name="username" placeholder="Student Name" >
+                    <!-- <label for="">Password :</label> -->
+                    <input type="password" name="password" placeholder="Enter Password" >
+                    <button type="submit">Login</button>
+                    <label for="">
+                        <input type="checkbox" name="remember" checked="checked" > Remember Me
+                    </label>
+                </div>
+                <div class="container" style="background-color: bisque;">
+                    <button type="button" class="cancelbtn">Cancel</button>
+                    <span class="fpwd">Forgot <a href="">Password?</a></span>
+                </div>
+            </form>
+        </div>
+    </body>
+</html>

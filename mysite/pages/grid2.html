@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Grid2:CSS</title>
+        <style>
+            .header{
+                grid-area: header;
+                height: 50px;
+            }
+            .left{
+                grid-area: left;
+                height: 400px;
+            }
+            .main{
+                grid-area: main;
+            }
+            .right{
+                grid-area: right;
+            }
+            .footer{
+                grid-area: footer;
+                height: 150px;
+            }
+            .gridContainer{
+                display: grid;
+                grid-template-areas: "header header header"
+                                     "left main right"
+                                     "footer footer footer";
+                grid-template-columns: 0.7fr 3fr 0.5fr;
+                background-color: aqua;
+                gap: 3px;
+            }
+            .gridContainer > div{
+                background-color: bisque;
+                margin: 5px;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="gridContainer">
+            <div class="header">Header</div>
+            <div class="left">Left</div>
+            <div class="main">Main</div>
+            <div class="right">Right</div>
+            <div class="footer">Footer</div>
+        </div>
+    </body>
+</html>

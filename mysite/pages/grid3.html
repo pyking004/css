@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Grid3:CSS</title>
+        <style>
+            h1{
+                background-color: aqua;
+                color: red;
+                text-align: center;
+            }
+            .gridContainer{
+                display: grid;
+                grid-template-columns: auto auto auto auto;
+                /* border: 1px solid red; */
+                gap: 10px;
+            }
+            .gridContainer > div{
+                border: 1px solid blue;
+                /* text-align: center; */
+                height: 200px;
+                width: 300px;
+            }
+            .gridContainer > div > a > img{
+                height: 200px;
+                width: 300px;
+            }
+        </style>
+    </head>
+    <body>
+        <h1>List of Courses</h1>
+        <div class="gridContainer">
+            <div>
+                <a href="/pages/boxsizing.html">
+                    <img src="/assets/images/js.jpg" alt="">
+                </a>
+            </div>
+            <div>GridItem2</div>
+            <div>GridItem3</div>
+            <div>GridItem4</div>
+            <div>GridItem5</div>
+            <div>GridItem6</div>
+            <div>GridItem7</div>
+            <div>GridItem8</div>
+            <div>GridItem9</div>
+        </div>
+    </body>
+</html>

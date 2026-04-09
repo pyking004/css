@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Flex1:CSS</title>
+        <style>
+            .flexContainer{
+                display: flex;
+                border: 2px solid red;
+                /* justify-content: center; */
+                justify-content: end;
+                /* justify-content: start; */
+                height: 200px;
+                align-items: baseline;
+                /* align-items: center; */
+                /* align-items: end; */
+            }
+            .flexContainer > div{
+                border: 2px solid blue;
+                margin: 5px;
+                padding: 5px;
+                font-size: 25px;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="flexContainer">
+            <div>Flex1</div>
+            <div>Flex2</div>
+            <div>Flex3</div>
+            <div>Flex4</div>
+            <div>Flex5</div>
+        </div>
+    </body>
+</html>

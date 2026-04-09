@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>selectors:css</title>
+        <style>
+            /* class selector */
+            .header{
+                color: red;
+                text-align: center;
+                background-color: aquamarine;
+            }
+            /* tag selector */
+            h3{
+                color: blue;
+                text-align: center;
+            }
+            /* id selector */
+            #h3_2{
+                background-color: bisque;
+            }
+            /* attribute select */
+            a[href="/index.html"]{
+                font-size: 25px;
+                text-decoration: none;
+                background-color: cornsilk;
+                color: red;
+            }
+            /* psuedo class selector */
+            .header:hover{
+                background-color: rgb(1, 1, 27);
+                color: aliceblue;
+            }
+            /* universal selector */
+            *{
+                font-family: Verdana, Geneva, Tahoma, sans-serif;
+            }
+        </style>
+    </head>
+    <body>
+        <div class="header">
+            <h1>Web App Development:css</h1>
+            <a href="/index.html">HOME</a>
+            <a href="/pages/inline.html">Inline</a>
+            <a href="/pages/internal.html">Internal</a>
+            <a href="/pages/external.html">External</a>
+            <a href="/pages/boxmodel.html">BoxModel</a>
+            <a href="/pages/elementtypes.html">ElementTypes</a>
+            <a href="/pages/selectors.html">selectors</a>
+            <a href="/pages/boxsizing.html">BoxSizing</a>
+        </div>
+        <div class="main">
+            <h3>Selectors Page</h3>
+            <h3 id="h3_2">Selectors Page</h3>
+            <h3>Selectors Page</h3>
+            <h4>welcome</h4>
+        </div>
+        <div class="footer">
+            <h1>Thanks for Watching</h1>
+        </div>
+    </body>
+</html>
